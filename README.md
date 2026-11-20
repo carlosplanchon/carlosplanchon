@@ -16,6 +16,10 @@ That work extends into [firmauy-mcp-inspect](https://github.com/carlosplanchon/f
 
 [gencedula](https://github.com/carlosplanchon/gencedula) reaches further back, growing out of a script I wrote in 2014 to verify Uruguayan cédula check digits before being published as a repository in 2019.
 
+## Browser agents
+
+I [contributed lifecycle hooks](https://github.com/browser-use/browser-use/pull/1028) to [**Browser Use**](https://github.com/browser-use/browser-use), adding `on_step_start` and `on_step_end` extension points around each agent step. These hooks let developers instrument, observe, and customize agent execution without modifying the core execution loop, enabling use cases such as tracing, policy enforcement, dynamic control, and integration with external systems. The hooks are now part of Browser Use's public API, and I also wrote their [official documentation](https://docs.browser-use.com/open-source/customize/hooks).
+
 ## Arch Linux and terminal environment
 
 My reproducible Arch Linux workstation and terminal environment are defined in [sway-workstation](https://github.com/carlosplanchon/sway-workstation), [zsh-classic-stack](https://github.com/carlosplanchon/zsh-classic-stack), and [starship-p10k-rainbow](https://github.com/carlosplanchon/starship-p10k-rainbow).
@@ -29,10 +33,6 @@ I also maintain [**rsyscall-ng**](https://github.com/carlosplanchon/rsyscall-ng)
 ## Market microstructure
 
 [**measurevolume**](https://github.com/carlosplanchon/measurevolume) grew out of a cross-exchange arbitrage system I worked on in early 2020, using order-book snapshots to estimate market-taker pressure from visible depth depletion. The analysis accounts for differences in published book depth through comparable observation windows, price bands, confidence tiers, and equal-window controls.
-
-## Browser agents
-
-I contributed lifecycle hooks to [**Browser Use**](https://github.com/browser-use/browser-use), adding `on_step_start` and `on_step_end` extension points around each agent step. These hooks let developers instrument, observe, and customize agent execution without modifying the core execution loop, enabling use cases such as tracing, policy enforcement, dynamic control, and integration with external systems. The hooks are now part of Browser Use's public API, and I also wrote their [official documentation](https://docs.browser-use.com/open-source/customize/hooks).
 
 ## Aviation
 
