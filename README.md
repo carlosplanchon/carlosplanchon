@@ -8,6 +8,10 @@ A few years later, in 2008, I wrote my first lines of code. I've been using it t
 
 These are some of the lineages that run through my work.
 
+## Open source community
+
+I am a co-founder of [**LibreCourseUY**](https://librecourse.uy), which I co-lead with [Emiliano Gandini](https://github.com/emiliano-go). We promote open-source software, hacker culture, and collaborative technical learning in Uruguay through hands-on workshops, community-driven projects, experimentation, and knowledge sharing.
+
 ## Open identity and digital signatures
 
 My work in this area focuses on making the cryptographic capabilities of Uruguay's electronic identity card accessible through open software and public standards.
@@ -74,11 +78,9 @@ Other projects include [worldclock-tty](https://github.com/carlosplanchon/worldc
 
 [**ClaudIA-CS1.6**](https://github.com/NicolasBentancur/ClaudIA-CS1.6), by [@NicolasBentancur](https://github.com/NicolasBentancur): a Counter-Strike 1.6 system with AI chat, accounts, economy, jobs, casino, chess, radio and social features.
 
-## Open source community
+## Beyond software
 
-Through [LibreCourseUY](https://librecourse.uy), which I co-lead with its founder, [Emiliano Gandini](https://github.com/emiliano-go), I help promote open-source software, technical learning, and collaboration in Uruguay.
-
-Outside of code, I row and fly, and occasionally contribute [aerial photography](https://commons.wikimedia.org/wiki/Special:ListFiles/Carlosplanchon) of Uruguay to Wikipedia. 🚣🛩️📷
+Outside of code, I row and fly, and occasionally contribute [aerial photography](https://commons.wikimedia.org/wiki/Special:ListFiles/Carlosplanchon) of Uruguay to Wikipedia and Wikimedia Commons under public-domain terms (CC0). 🚣🛩️📷
 
 <!--
 **carlosplanchon/carlosplanchon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
