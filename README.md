@@ -38,7 +38,7 @@ Alongside these, [**wifireconnect**](https://github.com/carlosplanchon/wifirecon
 
 ## Browser agents
 
-I [contributed lifecycle hooks](https://github.com/browser-use/browser-use/pull/1028) to [**Browser Use**](https://github.com/browser-use/browser-use), adding `on_step_start` and `on_step_end` extension points around each agent step. These hooks let developers instrument, observe, and customize agent execution without modifying the core execution loop, enabling use cases such as tracing, policy enforcement, dynamic control, and integration with external systems. The hooks are now part of Browser Use's public API, and I also wrote their [official documentation](https://docs.browser-use.com/open-source/customize/hooks).
+I [contributed lifecycle hooks](https://github.com/browser-use/browser-use/pull/1028) to [**Browser Use**](https://github.com/browser-use/browser-use), adding `on_step_start` and `on_step_end` extension points around each agent step. These hooks let developers instrument, observe, and customize agent execution without modifying the core execution loop, enabling use cases such as tracing, policy enforcement, dynamic control, and integration with external systems. These hooks became part of Browser Use's public API in the 0.x series, and I also authored their [original official documentation](https://github.com/browser-use/browser-use/blob/0346df06f764a7221142234e6f3fc5c4e7ab34f0/docs/customize/hooks.mdx).
 
 ## Backend systems
 
