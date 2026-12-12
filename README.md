@@ -26,34 +26,6 @@ I contributed native support for the card to [**OpenSC**](https://github.com/Ope
 
 My related work also includes [signing-attestations](https://github.com/carlosplanchon/signing-attestations).
 
-## Browser agents
-
-I [contributed lifecycle hooks](https://github.com/browser-use/browser-use/pull/1028) to [**Browser Use**](https://github.com/browser-use/browser-use), adding `on_step_start` and `on_step_end` extension points around each agent step. These hooks let developers instrument, observe, and customize agent execution without modifying the core execution loop, enabling use cases such as tracing, policy enforcement, dynamic control, and integration with external systems. The hooks are now part of Browser Use's public API, and I also wrote their [official documentation](https://docs.browser-use.com/open-source/customize/hooks).
-
-## Arch Linux and terminal environment
-
-My reproducible Arch Linux workstation and terminal environment are defined in [sway-workstation](https://github.com/carlosplanchon/sway-workstation), [zsh-classic-stack](https://github.com/carlosplanchon/zsh-classic-stack), and [starship-p10k-rainbow](https://github.com/carlosplanchon/starship-p10k-rainbow).
-
-## Backend systems
-
-I contribute to [**FastAPI Boilerplate**](https://github.com/benavlabs/FastAPI-boilerplate), a batteries-included foundation for production FastAPI applications, alongside [Igor Benav](https://github.com/igorbenav), whom I had the pleasure of meeting in Rio de Janeiro.
-
-I also maintain [**rsyscall-ng**](https://github.com/carlosplanchon/rsyscall-ng), a modernization of rsyscall that exposes local and remote Linux processes through syscall semantics from Python, with its native side reimplemented in Rust.
-
-## Market microstructure
-
-[**measurevolume**](https://github.com/carlosplanchon/measurevolume) grew out of a cross-exchange arbitrage system I worked on in early 2020, using order-book snapshots to estimate market-taker pressure from visible depth depletion. The analysis accounts for differences in published book depth through comparable observation windows, price bands, confidence tiers, and equal-window controls.
-
-## Aviation
-
-I've also made a couple of projects related to aviation: a [weight and balance calculator](https://github.com/carlosplanchon/weight-and-balance-calculator-piat) and a [takeoff performance calculator](https://github.com/carlosplanchon/takeoff-performance-calculator-piat) for the airplane I fly, the Pipistrel ALPHA Trainer.
-
-## Website preservation and reconstruction
-
-My work in website preservation began in 2018, with experiments in copying, preserving, and reconstructing websites.
-
-The [**SpiderCreator**](https://github.com/carlosplanchon/spidercreator) line started in 2019 from the code of [iww](https://github.com/MohamedHmini/iww), created by [Mohamed Hmini](https://github.com/MohamedHmini), and developed from that technical starting point over the following years.
-
 ## Networking and radio mapping
 
 [**Enodia**](https://github.com/carlosplanchon/enodia) explores offline, GNSS-independent localisation using Wi-Fi maps built from walks, turning the urban radio environment into a navigational reference.
@@ -64,13 +36,15 @@ That work also gave rise to [**asterpipe**](https://github.com/carlosplanchon/as
 
 Alongside these, [**wifireconnect**](https://github.com/carlosplanchon/wifireconnect) diagnoses connectivity failures and recovers Wi-Fi connections.
 
-## Other tools
+## Browser agents
 
-[**outfancy**](https://github.com/carlosplanchon/outfancy) was the first library I built, in 2014, when I was sixteen.
+I [contributed lifecycle hooks](https://github.com/browser-use/browser-use/pull/1028) to [**Browser Use**](https://github.com/browser-use/browser-use), adding `on_step_start` and `on_step_end` extension points around each agent step. These hooks let developers instrument, observe, and customize agent execution without modifying the core execution loop, enabling use cases such as tracing, policy enforcement, dynamic control, and integration with external systems. The hooks are now part of Browser Use's public API, and I also wrote their [official documentation](https://docs.browser-use.com/open-source/customize/hooks).
 
-[**xmlstreamer**](https://github.com/carlosplanchon/xmlstreamer) is a streaming parser I built for huge and unreliable XML feeds. It keeps memory bounded, isolates localized corruption instead of losing the whole feed, and makes partial failures explicit rather than silently repairing damaged input into data that was never there.
+## Backend systems
 
-Other projects include [worldclock-tty](https://github.com/carlosplanchon/worldclock-tty), [plotilleresample](https://github.com/carlosplanchon/plotilleresample), [tokenizesentences](https://github.com/carlosplanchon/tokenizesentences), [deblotch](https://github.com/carlosplanchon/deblotch), [checkcorruptedimages](https://github.com/carlosplanchon/checkcorruptedimages), [sqlitexplorer](https://github.com/carlosplanchon/sqlitexplorer), [llm-pydantic-tools](https://github.com/carlosplanchon/llm-pydantic-tools) and [parse-broken-json](https://github.com/carlosplanchon/parse-broken-json).
+I contribute to [**FastAPI Boilerplate**](https://github.com/benavlabs/FastAPI-boilerplate), a batteries-included foundation for production FastAPI applications, alongside [Igor Benav](https://github.com/igorbenav), whom I had the pleasure of meeting in Rio de Janeiro.
+
+I also maintain [**rsyscall-ng**](https://github.com/carlosplanchon/rsyscall-ng), a modernization of rsyscall that exposes local and remote Linux processes through syscall semantics from Python, with its native side reimplemented in Rust.
 
 ## Collaborations
 
@@ -79,6 +53,34 @@ I co-maintain [**ClaudIA**](https://github.com/gauchitodev/ClaudIA), originally 
 Widely used across our WhatsApp communities, the project took [**SawBot-MD**](https://github.com/martinezanthony/SawBot-MD), developed by [@martinezanthony](https://github.com/martinezanthony), as its technical starting point.
 
 [**ClaudIA-CS1.6**](https://github.com/NicolasBentancur/ClaudIA-CS1.6), by [@NicolasBentancur](https://github.com/NicolasBentancur): a Counter-Strike 1.6 system with AI chat, accounts, economy, jobs, casino, chess, radio and social features.
+
+## Website preservation and reconstruction
+
+My work in website preservation began in 2018, with experiments in copying, preserving, and reconstructing websites.
+
+The [**SpiderCreator**](https://github.com/carlosplanchon/spidercreator) line started in 2019 from the code of [iww](https://github.com/MohamedHmini/iww), created by [Mohamed Hmini](https://github.com/MohamedHmini), and developed from that technical starting point over the following years.
+
+## Market microstructure
+
+[**measurevolume**](https://github.com/carlosplanchon/measurevolume) grew out of a cross-exchange arbitrage system I worked on in early 2020, using order-book snapshots to estimate market-taker pressure from visible depth depletion. The analysis accounts for differences in published book depth through comparable observation windows, price bands, confidence tiers, and equal-window controls.
+
+## Aviation
+
+I've also made a couple of projects related to aviation: a [weight and balance calculator](https://github.com/carlosplanchon/weight-and-balance-calculator-piat) and a [takeoff performance calculator](https://github.com/carlosplanchon/takeoff-performance-calculator-piat) for the airplane I fly, the Pipistrel ALPHA Trainer.
+
+## Arch Linux and terminal environment
+
+My reproducible Arch Linux workstation and terminal environment are defined in [**sway-workstation**](https://github.com/carlosplanchon/sway-workstation), [zsh-classic-stack](https://github.com/carlosplanchon/zsh-classic-stack), and [starship-p10k-rainbow](https://github.com/carlosplanchon/starship-p10k-rainbow).
+
+[**sway-deere**](https://github.com/gauchitodev/sway-deere), developed by [@gauchitodev](https://github.com/gauchitodev), builds upon sway-workstation to create a touch-oriented Linux desktop inspired by John Deere's G5 CommandCenter interfaces.
+
+## Other tools
+
+[**outfancy**](https://github.com/carlosplanchon/outfancy) was the first library I built, in 2014, when I was sixteen.
+
+[**xmlstreamer**](https://github.com/carlosplanchon/xmlstreamer) is a streaming parser I built for huge and unreliable XML feeds. It keeps memory bounded, isolates localized corruption instead of losing the whole feed, and makes partial failures explicit rather than silently repairing damaged input into data that was never there.
+
+Other projects include [worldclock-tty](https://github.com/carlosplanchon/worldclock-tty), [plotilleresample](https://github.com/carlosplanchon/plotilleresample), [tokenizesentences](https://github.com/carlosplanchon/tokenizesentences), [deblotch](https://github.com/carlosplanchon/deblotch), [checkcorruptedimages](https://github.com/carlosplanchon/checkcorruptedimages), [sqlitexplorer](https://github.com/carlosplanchon/sqlitexplorer), [llm-pydantic-tools](https://github.com/carlosplanchon/llm-pydantic-tools) and [parse-broken-json](https://github.com/carlosplanchon/parse-broken-json).
 
 ## Beyond software
 
