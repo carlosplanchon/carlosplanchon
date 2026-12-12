@@ -46,7 +46,10 @@ The [**SpiderCreator**](https://github.com/carlosplanchon/spidercreator) line st
 
 ## Networking and radio mapping
 
-[**Enodia**](https://github.com/carlosplanchon/enodia) explores offline, GNSS-independent localisation using Wi-Fi maps built from walks. Alongside it, [ifpeek](https://github.com/carlosplanchon/ifpeek) provides network inspection for Linux, while [wifireconnect](https://github.com/carlosplanchon/wifireconnect) diagnoses connectivity failures and recovers Wi-Fi connections.
+[**Enodia**](https://github.com/carlosplanchon/enodia) explores offline, GNSS-independent localisation using Wi-Fi maps built from walks, turning the urban radio environment into a navigational reference.
+[**ifpeek**](https://github.com/carlosplanchon/ifpeek) provides native Linux network inspection and adaptive Wi-Fi scanning through Netlink and D-Bus.
+[**asterpipe**](https://github.com/carlosplanchon/asterpipe) brings an Android phone's GNSS measurements into Linux through Bluetooth PAN and gpsd, providing an independent positioning reference without occupying the laptop's Wi-Fi interface.
+[**wifireconnect**](https://github.com/carlosplanchon/wifireconnect) diagnoses connectivity failures and recovers Wi-Fi connections.
 
 ## Other tools
 
