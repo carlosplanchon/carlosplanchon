@@ -74,7 +74,9 @@ Other projects include [worldclock-tty](https://github.com/carlosplanchon/worldc
 
 ## Collaborations
 
-[**ClaudIA**](https://github.com/gauchitodev/ClaudIA), by [@gauchitodev](https://github.com/gauchitodev): a WhatsApp bot with AI conversation, games, economy, moderation, memory and autonomous group interactions.
+I co-maintain [**ClaudIA**](https://github.com/gauchitodev/ClaudIA), originally created by [@gauchitodev](https://github.com/gauchitodev), an open-source WhatsApp platform combining autonomous AI agents, community management, socioeconomic simulation, and a distributed multi-instance architecture with extensible control planes known as *Colmenas* (hives).
+
+Widely used across our WhatsApp communities, the project took [**SawBot-MD**](https://github.com/martinezanthony/SawBot-MD), developed by [@martinezanthony](https://github.com/martinezanthony), as its technical starting point.
 
 [**ClaudIA-CS1.6**](https://github.com/NicolasBentancur/ClaudIA-CS1.6), by [@NicolasBentancur](https://github.com/NicolasBentancur): a Counter-Strike 1.6 system with AI chat, accounts, economy, jobs, casino, chess, radio and social features.
 
