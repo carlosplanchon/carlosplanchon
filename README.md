@@ -46,6 +46,10 @@ I contribute to [**FastAPI Boilerplate**](https://github.com/benavlabs/FastAPI-b
 
 I also maintain [**rsyscall-ng**](https://github.com/carlosplanchon/rsyscall-ng), a modernization of rsyscall that exposes local and remote Linux processes through syscall semantics from Python, with its native side reimplemented in Rust.
 
+## Data ingestion and processing
+
+[**xmlstreamer**](https://github.com/carlosplanchon/xmlstreamer) grew out of my professional work with large-scale data ingestion. It is a Python library designed to process massive and unreliable XML feeds with bounded memory, conservative error recovery, and explicit partial-failure semantics.
+
 ## Collaborations
 
 I co-maintain [**ClaudIA**](https://github.com/gauchitodev/ClaudIA), originally created by [@gauchitodev](https://github.com/gauchitodev), an open-source WhatsApp platform combining autonomous AI agents, community management, socioeconomic simulation, and a distributed multi-instance architecture with extensible control planes known as *Colmenas* (hives).
@@ -72,13 +76,11 @@ I've also made a couple of projects related to aviation: a [weight and balance c
 
 My reproducible Arch Linux workstation and terminal environment are defined in [**sway-workstation**](https://github.com/carlosplanchon/sway-workstation), [zsh-classic-stack](https://github.com/carlosplanchon/zsh-classic-stack), and [starship-p10k-rainbow](https://github.com/carlosplanchon/starship-p10k-rainbow).
 
-[**sway-deere**](https://github.com/gauchitodev/sway-deere), developed by [@gauchitodev](https://github.com/gauchitodev), builds upon sway-workstation to create a touch-oriented Linux desktop inspired by John Deere's G5 CommandCenter interfaces.
+[**sway-deere**](https://github.com/gauchitodev/sway-deere), developed by [@gauchitodev](https://github.com/gauchitodev), builds upon [sway-workstation](https://github.com/carlosplanchon/sway-workstation) to create a touch-oriented Linux desktop inspired by John Deere's G5 CommandCenter interfaces.
 
 ## Other tools
 
 [**outfancy**](https://github.com/carlosplanchon/outfancy) was the first library I built, in 2014, when I was sixteen.
-
-[**xmlstreamer**](https://github.com/carlosplanchon/xmlstreamer) is a streaming parser I built for huge and unreliable XML feeds. It keeps memory bounded, isolates localized corruption instead of losing the whole feed, and makes partial failures explicit rather than silently repairing damaged input into data that was never there.
 
 Other projects include [worldclock-tty](https://github.com/carlosplanchon/worldclock-tty), [plotilleresample](https://github.com/carlosplanchon/plotilleresample), [tokenizesentences](https://github.com/carlosplanchon/tokenizesentences), [deblotch](https://github.com/carlosplanchon/deblotch), [checkcorruptedimages](https://github.com/carlosplanchon/checkcorruptedimages), [sqlitexplorer](https://github.com/carlosplanchon/sqlitexplorer), [llm-pydantic-tools](https://github.com/carlosplanchon/llm-pydantic-tools) and [parse-broken-json](https://github.com/carlosplanchon/parse-broken-json).
 
