@@ -10,11 +10,17 @@ These are some of the lineages that run through my work.
 
 ## Open identity and digital signatures
 
-[**FirmaUY**](https://firmauy.com/) is an open-source set of tools for signing and verifying documents with Uruguay's electronic identity card. [FirmaUY Desktop](https://github.com/carlosplanchon/firmauy-desktop) provides a graphical application for Windows and Linux and was released as a public alpha in November 2026. It is built on the [FirmaUY core](https://github.com/carlosplanchon/firmauy), which exposes the same signing and verification capabilities through the command line and a Python API. Signing and verification are performed locally, so documents do not need to be uploaded to a remote service.
+My work in this area focuses on making the cryptographic capabilities of Uruguay's electronic identity card accessible through open software and public standards.
 
-The work also extends into [firmauy-mcp-inspect](https://github.com/carlosplanchon/firmauy-mcp-inspect), [signing-attestations](https://github.com/carlosplanchon/signing-attestations), and my contributions to [OpenSC](https://github.com/OpenSC/OpenSC). There, I [added support](https://github.com/OpenSC/OpenSC/pull/3729) for the Uruguayan electronic ID through a dedicated card driver and synthetic PKCS#15 implementation, giving software that uses PKCS#11 access to the card's certificates, PIN verification and digital-signature operations. I later added [public identity data as PKCS#15 objects](https://github.com/OpenSC/OpenSC/pull/3747). Nicolás Gutiérrez contributed card identification, testing across different card batches, and later work on contactless access.
+I contributed native support for the card to [**OpenSC**](https://github.com/OpenSC/OpenSC), implementing a [dedicated card driver and synthetic PKCS#15 layer](https://github.com/OpenSC/OpenSC/pull/3729), followed by [exposure of public identity data as PKCS#15 objects](https://github.com/OpenSC/OpenSC/pull/3747). [Nicolás Gutiérrez](https://github.com/nicolasgutierredev) contributed card identification, testing across different card batches, and subsequent work on contactless access.
 
-[gencedula](https://github.com/carlosplanchon/gencedula) reaches further back. It grew out of a script I wrote in 2014 to verify Uruguayan cédula check digits and was published as a repository in 2019.
+[**FirmaUY**](https://firmauy.com/) builds on this open cryptographic infrastructure to provide a set of tools for signing and verifying documents:
+
+- [**FirmaUY Core**](https://github.com/carlosplanchon/firmauy) exposes signing and verification capabilities through a CLI and Python API.
+- [**FirmaUY Desktop**](https://github.com/carlosplanchon/firmauy-desktop) provides a graphical application for Windows and Linux, publicly released as an alpha in November 2026.
+- [**FirmaUY MCP Inspect**](https://github.com/carlosplanchon/firmauy-mcp-inspect) exposes document signature inspection through the Model Context Protocol.
+
+My related work also includes [signing-attestations](https://github.com/carlosplanchon/signing-attestations).
 
 ## Browser agents
 
