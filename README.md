@@ -28,7 +28,7 @@ My related work also includes [signing-attestations](https://github.com/carlospl
 
 ## Networking and radio mapping
 
-[**Enodia**](https://github.com/carlosplanchon/enodia) explores offline, GNSS-independent localisation using Wi-Fi maps built from walks, turning the urban radio environment into a navigational reference.
+[**Enodia**](https://enodiaproject.org/) explores offline, GNSS-independent localisation using Wi-Fi maps built from walks, turning the urban radio environment into a navigational reference. [Source code](https://github.com/carlosplanchon/enodia).
 
 It builds upon [**ifpeek**](https://github.com/carlosplanchon/ifpeek), an earlier library of mine for native Linux network inspection, whose Wi-Fi scanning capabilities have expanded considerably through Enodia's development.
 
