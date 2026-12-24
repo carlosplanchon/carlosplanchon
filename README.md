@@ -82,7 +82,7 @@ My reproducible Arch Linux workstation and terminal environment are defined in [
 
 [**outfancy**](https://github.com/carlosplanchon/outfancy) was the first library I built, in 2014, when I was sixteen.
 
-Other projects include [**Python Formal**](https://github.com/carlosplanchon/python-formal), [worldclock-tty](https://github.com/carlosplanchon/worldclock-tty), [plotilleresample](https://github.com/carlosplanchon/plotilleresample), [tokenizesentences](https://github.com/carlosplanchon/tokenizesentences), [deblotch](https://github.com/carlosplanchon/deblotch), [checkcorruptedimages](https://github.com/carlosplanchon/checkcorruptedimages), [sqlitexplorer](https://github.com/carlosplanchon/sqlitexplorer), [llm-pydantic-tools](https://github.com/carlosplanchon/llm-pydantic-tools) and [parse-broken-json](https://github.com/carlosplanchon/parse-broken-json).
+Other projects include [Python Formal](https://github.com/carlosplanchon/python-formal), [worldclock-tty](https://github.com/carlosplanchon/worldclock-tty), [plotilleresample](https://github.com/carlosplanchon/plotilleresample), [tokenizesentences](https://github.com/carlosplanchon/tokenizesentences), [deblotch](https://github.com/carlosplanchon/deblotch), [checkcorruptedimages](https://github.com/carlosplanchon/checkcorruptedimages), [sqlitexplorer](https://github.com/carlosplanchon/sqlitexplorer), [llm-pydantic-tools](https://github.com/carlosplanchon/llm-pydantic-tools) and [parse-broken-json](https://github.com/carlosplanchon/parse-broken-json).
 
 ## Beyond software
 
